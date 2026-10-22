@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "corner-store-groove",
+      "title": "Corner Store Groove",
+      "era": "70s",
+      "file": "corner-store-groove.mp4",
+      "bytes": 1807057,
+      "sha256": "94b3870f032f8b3e0b03973f7ce57614ecdef2ecb7295a840262a18e07d5a846"
+    },
+    {
+      "id": "card-show-saturday",
+      "title": "Card Show Saturday",
+      "era": "80s",
+      "file": "card-show-saturday.mp4",
+      "bytes": 1786686,
+      "sha256": "2c2a09c16f8242ce9ddd36b3ec863a689cb62b7258cc6882b87cc38bf12994a5"
+    },
+    {
+      "id": "junk-wax",
+      "title": "Junk Wax",
+      "era": "90s",
+      "file": "junk-wax.mp4",
+      "bytes": 1660980,
+      "sha256": "ca75967c090a46235e43f44168d07a4e25f20d0cfb73c1972a24d00ea2baa98b"
+    },
+    {
+      "id": "slab-and-chill",
+      "title": "Slab and Chill",
+      "era": "modern",
+      "file": "slab-and-chill.mp4",
+      "bytes": 1581348,
+      "sha256": "8b014dc16a9005220c0b2432b3615415e1f0ecdc729d5df8d6a04c5de2529c4a"
+    }
+  ]
+}
