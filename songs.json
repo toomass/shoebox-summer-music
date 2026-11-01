@@ -2,36 +2,553 @@
   "version": 1,
   "songs": [
     {
-      "id": "corner-store-groove",
-      "title": "Corner Store Groove",
+      "id": "van-morrison-1970",
+      "title": "Van Morrison 1970",
       "era": "70s",
-      "file": "corner-store-groove.mp4",
-      "bytes": 1807057,
-      "sha256": "94b3870f032f8b3e0b03973f7ce57614ecdef2ecb7295a840262a18e07d5a846"
+      "year": 1970,
+      "file": "van-morrison-1970.mp4",
+      "bytes": 1465099,
+      "sha256": "3510e4217ba03e1d3f5b751125a21f901ce5765b5ff890c93ebef309a73c2889"
     },
     {
-      "id": "card-show-saturday",
-      "title": "Card Show Saturday",
+      "id": "cat-stevens-1970",
+      "title": "Cat Stevens 1970",
+      "era": "70s",
+      "year": 1970,
+      "file": "cat-stevens-1970.mp4",
+      "bytes": 1388450,
+      "sha256": "cad0fd711f8e052c3c8aa990937e3cdd3318345dafb0a7cdfb50db92d273b411"
+    },
+    {
+      "id": "the-velvet-underground-1970",
+      "title": "The Velvet Underground 1970",
+      "era": "70s",
+      "year": 1970,
+      "file": "the-velvet-underground-1970.mp4",
+      "bytes": 1222080,
+      "sha256": "e698b71a2fc846b522f3df33399ebf3449250b264f53da73788f11d889e597e4"
+    },
+    {
+      "id": "al-green-1972",
+      "title": "Al Green 1972",
+      "era": "70s",
+      "year": 1972,
+      "file": "al-green-1972.mp4",
+      "bytes": 1391625,
+      "sha256": "f4e0f1b98afb02dd35c79bbcf11566ef814d77f094c99621ac6ae80805729c12"
+    },
+    {
+      "id": "al-green-1972-2",
+      "title": "Al Green 1972 (2)",
+      "era": "70s",
+      "year": 1972,
+      "file": "al-green-1972-2.mp4",
+      "bytes": 1582611,
+      "sha256": "0be30f5f4f2fe59ab3d877cd872792bc30d3080f7509921f08dca009002728bf"
+    },
+    {
+      "id": "kool-the-gang-1974",
+      "title": "Kool & the Gang 1974",
+      "era": "70s",
+      "year": 1974,
+      "file": "kool-the-gang-1974.mp4",
+      "bytes": 1496988,
+      "sha256": "413fd85fd4a0025efd138b88f1716b12b0927685b4f60e21adab6d07d435ff56"
+    },
+    {
+      "id": "joni-mitchell-1974",
+      "title": "Joni Mitchell 1974",
+      "era": "70s",
+      "year": 1974,
+      "file": "joni-mitchell-1974.mp4",
+      "bytes": 1615519,
+      "sha256": "541144f5dfe6665f6b4fdf5cfe038c5ef713e294ec0239219bcdac1464bd5dfe"
+    },
+    {
+      "id": "ohio-players-1974",
+      "title": "Ohio Players 1974",
+      "era": "70s",
+      "year": 1974,
+      "file": "ohio-players-1974.mp4",
+      "bytes": 1865276,
+      "sha256": "d5fe6358845b4cf7e375da6835cfb82495dd6474c6ec11df7ae4f73fa42a5f49"
+    },
+    {
+      "id": "david-bowie-1975",
+      "title": "David Bowie 1975",
+      "era": "70s",
+      "year": 1975,
+      "file": "david-bowie-1975.mp4",
+      "bytes": 1492650,
+      "sha256": "28ccf28aee17cf00e3d083d3eeb0af39c8a5e9b23c27c96fa740f65c18837ffb"
+    },
+    {
+      "id": "boston-1976",
+      "title": "Boston 1976",
+      "era": "70s",
+      "year": 1976,
+      "file": "boston-1976.mp4",
+      "bytes": 1579607,
+      "sha256": "7ac7e95f652cf84c5e56dfe7d538bae52abf8a0d51f65b498ac12d7f676337f5"
+    },
+    {
+      "id": "eagles-1976",
+      "title": "Eagles 1976",
+      "era": "70s",
+      "year": 1976,
+      "file": "eagles-1976.mp4",
+      "bytes": 1253332,
+      "sha256": "a99f7455e292bf2b66fc5c74a2b1ad592da8df6ba9aa69df1e3aedc314df19f0"
+    },
+    {
+      "id": "roy-ayers-1976",
+      "title": "Roy Ayers 1976",
+      "era": "70s",
+      "year": 1976,
+      "file": "roy-ayers-1976.mp4",
+      "bytes": 1578771,
+      "sha256": "240912a2ccd516c58c46aa4530d944c5b6debd0ba8e482e870c3af5d0b8b1978"
+    },
+    {
+      "id": "steve-miller-band-1976",
+      "title": "Steve Miller Band 1976",
+      "era": "70s",
+      "year": 1976,
+      "file": "steve-miller-band-1976.mp4",
+      "bytes": 1559989,
+      "sha256": "49f7a9908fa5a2ef25fc0906f5437990235508928f6b867a1af94a516751aa39"
+    },
+    {
+      "id": "bee-gees-1977",
+      "title": "Bee Gees 1977",
+      "era": "70s",
+      "year": 1977,
+      "file": "bee-gees-1977.mp4",
+      "bytes": 1383224,
+      "sha256": "1f2cf0c5e8a29cb6cd6cd4d115943753cb90d6c37b32d2a62b0797fe15bcdd37"
+    },
+    {
+      "id": "kansas-1977",
+      "title": "Kansas 1977",
+      "era": "70s",
+      "year": 1977,
+      "file": "kansas-1977.mp4",
+      "bytes": 1711494,
+      "sha256": "e954f55fa9efcce79700ac21a677570ed44c0c5a6799e2f84f7d592033139d55"
+    },
+    {
+      "id": "the-cars-1978",
+      "title": "The Cars 1978",
+      "era": "70s",
+      "year": 1978,
+      "file": "the-cars-1978.mp4",
+      "bytes": 1366002,
+      "sha256": "14bd40cf4f5e9512478db9e8fbc1e735b790f29b75ce101ded0ba99cac67a3c2"
+    },
+    {
+      "id": "dire-straits-1978",
+      "title": "Dire Straits 1978",
+      "era": "70s",
+      "year": 1978,
+      "file": "dire-straits-1978.mp4",
+      "bytes": 1339059,
+      "sha256": "33f8299be3a6849db1d04fe0137fcec0e9a6b8997269db4bc7db64c7739dee38"
+    },
+    {
+      "id": "warren-zevon-1978",
+      "title": "Warren Zevon 1978",
+      "era": "70s",
+      "year": 1978,
+      "file": "warren-zevon-1978.mp4",
+      "bytes": 1352995,
+      "sha256": "7c42332674c3863eed9c93bdf199039a7bd635e106117670d2d7ea30d56d675d"
+    },
+    {
+      "id": "chic-1979",
+      "title": "Chic 1979",
+      "era": "70s",
+      "year": 1979,
+      "file": "chic-1979.mp4",
+      "bytes": 1519479,
+      "sha256": "98b3a6e5bb6da4d1c4fedaafa11bec46e6926ed25fd1025ae0301b711d3f0518"
+    },
+    {
+      "id": "sister-sledge-1979",
+      "title": "Sister Sledge 1979",
+      "era": "70s",
+      "year": 1979,
+      "file": "sister-sledge-1979.mp4",
+      "bytes": 1676259,
+      "sha256": "869cfa4345409d301c1eb9e22686751a6b68ecf6f8747b9751961b82691099fd"
+    },
+    {
+      "id": "the-police-1979",
+      "title": "The Police 1979",
+      "era": "70s",
+      "year": 1979,
+      "file": "the-police-1979.mp4",
+      "bytes": 1238417,
+      "sha256": "bfa58c61e613b51bd6fd7207cd28ac450cce100b6d7618be0493f678e54289e0"
+    },
+    {
+      "id": "chic-1979-2",
+      "title": "Chic 1979 (2)",
+      "era": "70s",
+      "year": 1979,
+      "file": "chic-1979-2.mp4",
+      "bytes": 1652582,
+      "sha256": "40777c147c4f301e8d97364a4d6e9d877a4cfe1e5ac3f1bc39bf5f1fa6b353c0"
+    },
+    {
+      "id": "van-halen-1981",
+      "title": "Van Halen 1981",
       "era": "80s",
-      "file": "card-show-saturday.mp4",
-      "bytes": 1786686,
-      "sha256": "2c2a09c16f8242ce9ddd36b3ec863a689cb62b7258cc6882b87cc38bf12994a5"
+      "year": 1981,
+      "file": "van-halen-1981.mp4",
+      "bytes": 1794362,
+      "sha256": "f763ab60b7a63e1aae8e9fdde2bccc5ce1b2800a4e462ba6c6a4ebdd0b8c3fec"
     },
     {
-      "id": "junk-wax",
-      "title": "Junk Wax",
+      "id": "hall-oates-1981",
+      "title": "Hall & Oates 1981",
+      "era": "80s",
+      "year": 1981,
+      "file": "hall-oates-1981.mp4",
+      "bytes": 1586159,
+      "sha256": "b5e1ab03671d55869e2ccfdfa77180a31ee4b4eb7fb5674312563d40bc7522b6"
+    },
+    {
+      "id": "squeeze-1981",
+      "title": "Squeeze 1981",
+      "era": "80s",
+      "year": 1981,
+      "file": "squeeze-1981.mp4",
+      "bytes": 1457168,
+      "sha256": "f6fe8195afe9744ce18a3013e74bc66550ac7411f097daed082f651908ea39c0"
+    },
+    {
+      "id": "michael-jackson-1982",
+      "title": "Michael Jackson 1982",
+      "era": "80s",
+      "year": 1982,
+      "file": "michael-jackson-1982.mp4",
+      "bytes": 825293,
+      "sha256": "22cdf0c9d055b5cd92465966a24b1675ad16dfcca3bc2e0c6674d9d7df4ff450"
+    },
+    {
+      "id": "the-english-beat-1982",
+      "title": "The English Beat 1982",
+      "era": "80s",
+      "year": 1982,
+      "file": "the-english-beat-1982.mp4",
+      "bytes": 1328426,
+      "sha256": "5d725b1b19f30d5bb7ec284b786a857a9468137dc6c1e9ca33f50ab8563e4a88"
+    },
+    {
+      "id": "madonna-1983",
+      "title": "Madonna 1983",
+      "era": "80s",
+      "year": 1983,
+      "file": "madonna-1983.mp4",
+      "bytes": 1564462,
+      "sha256": "9078057cd0af9aaa04aa72b20cb3dc23a9f5dcfca41abb5887e039ba9e0128a2"
+    },
+    {
+      "id": "roxy-music-1983",
+      "title": "Roxy Music 1983",
+      "era": "80s",
+      "year": 1983,
+      "file": "roxy-music-1983.mp4",
+      "bytes": 1679549,
+      "sha256": "f16ad158a212d66b8b6031dabdbb2a79cc95e13225722b63cde3fc63f5fd6bd7"
+    },
+    {
+      "id": "prince-1984",
+      "title": "Prince 1984",
+      "era": "80s",
+      "year": 1984,
+      "file": "prince-1984.mp4",
+      "bytes": 1211724,
+      "sha256": "01fb944a24ad31abf3a121aa332dc1b8f1434a0b5f9e44936600d9ca51d557f5"
+    },
+    {
+      "id": "van-halen-1984",
+      "title": "Van Halen 1984",
+      "era": "80s",
+      "year": 1984,
+      "file": "van-halen-1984.mp4",
+      "bytes": 1685094,
+      "sha256": "09f9f5478e567fa2868b79e173562abd67b924e6f708840f478aff2d7886a446"
+    },
+    {
+      "id": "rap-1985",
+      "title": "Rap 1985",
+      "era": "80s",
+      "year": 1985,
+      "file": "rap-1985.mp4",
+      "bytes": 975300,
+      "sha256": "40ab9abbbb1d832e0e3c5ebe8d9b8f60c9aa22999227289316c287d1840ecbe6"
+    },
+    {
+      "id": "tears-for-fears-1985",
+      "title": "Tears for Fears 1985",
+      "era": "80s",
+      "year": 1985,
+      "file": "tears-for-fears-1985.mp4",
+      "bytes": 1474414,
+      "sha256": "6996d2f12be2a9354e34c995c4f78b9d88d5131be288c4d2d141199fb3317d4f"
+    },
+    {
+      "id": "r-e-m-1985",
+      "title": "R.E.M. 1985",
+      "era": "80s",
+      "year": 1985,
+      "file": "r-e-m-1985.mp4",
+      "bytes": 1024247,
+      "sha256": "aea98f914a299088cd53667ec61691ad76c51acee0ff3e22a9e05fd944cd254d"
+    },
+    {
+      "id": "the-cure-1987",
+      "title": "The Cure 1987",
+      "era": "80s",
+      "year": 1987,
+      "file": "the-cure-1987.mp4",
+      "bytes": 1213553,
+      "sha256": "2d2b4b71f2d905e48f17985ea8dbc88eeef6de4f2b440db28131d628233c3260"
+    },
+    {
+      "id": "crowded-house-1987",
+      "title": "Crowded House 1987",
+      "era": "80s",
+      "year": 1987,
+      "file": "crowded-house-1987.mp4",
+      "bytes": 1698794,
+      "sha256": "48e33851f435eaa308025a334bd87c4f0d905490d65f4cb00d5f4cae68f32aa5"
+    },
+    {
+      "id": "guns-n-roses-1988",
+      "title": "Guns N' Roses 1988",
+      "era": "80s",
+      "year": 1988,
+      "file": "guns-n-roses-1988.mp4",
+      "bytes": 1485575,
+      "sha256": "6d94a109f1f38f8df3a19d7bdc4a09276042ec9bae716804dd5efca99ff4319a"
+    },
+    {
+      "id": "the-stone-roses-1989",
+      "title": "The Stone Roses 1989",
+      "era": "80s",
+      "year": 1989,
+      "file": "the-stone-roses-1989.mp4",
+      "bytes": 1488847,
+      "sha256": "6845a71895aa38f790cbad8a888d17fd9caaec054cd8ef0b6c9e49fa491956cb"
+    },
+    {
+      "id": "the-sundays-1990",
+      "title": "The Sundays 1990",
       "era": "90s",
-      "file": "junk-wax.mp4",
-      "bytes": 1660980,
-      "sha256": "ca75967c090a46235e43f44168d07a4e25f20d0cfb73c1972a24d00ea2baa98b"
+      "year": 1990,
+      "file": "the-sundays-1990.mp4",
+      "bytes": 1329491,
+      "sha256": "bd99ca34d5f974fa1535092ba4c88232f4c73d896770504cf7f627dc0b066431"
     },
     {
-      "id": "slab-and-chill",
-      "title": "Slab and Chill",
+      "id": "ride-1990",
+      "title": "Ride 1990",
+      "era": "90s",
+      "year": 1990,
+      "file": "ride-1990.mp4",
+      "bytes": 1750565,
+      "sha256": "59b15193713dbafffd72f84eaa9b2c83b378f25db63a02a68774edec1207ebdf"
+    },
+    {
+      "id": "massive-attack-1991",
+      "title": "Massive Attack 1991",
+      "era": "90s",
+      "year": 1991,
+      "file": "massive-attack-1991.mp4",
+      "bytes": 1625712,
+      "sha256": "786f59b91bcaf85181ccbf38bb85dae1dbe61f02e072e5ecd77dd791541011fe"
+    },
+    {
+      "id": "a-tribe-called-quest-1991",
+      "title": "A Tribe Called Quest 1991",
+      "era": "90s",
+      "year": 1991,
+      "file": "a-tribe-called-quest-1991.mp4",
+      "bytes": 1429377,
+      "sha256": "7309b9aedd9b07908da60de8c586cfdcb04924e5c43de096c18ae544b928ef44"
+    },
+    {
+      "id": "nirvana-1991",
+      "title": "Nirvana 1991",
+      "era": "90s",
+      "year": 1991,
+      "file": "nirvana-1991.mp4",
+      "bytes": 1331167,
+      "sha256": "e98a45d80cab116417fb2481f95f93cf6a16e09b0611494e8ef6dc409be61099"
+    },
+    {
+      "id": "rap-1992",
+      "title": "Rap 1992",
+      "era": "90s",
+      "year": 1992,
+      "file": "rap-1992.mp4",
+      "bytes": 1271203,
+      "sha256": "54e08d0d20ff568c6ff457ae661981de36ee5946c4566253a47191d5798ce5a8"
+    },
+    {
+      "id": "gin-blossoms-1992",
+      "title": "Gin Blossoms 1992",
+      "era": "90s",
+      "year": 1992,
+      "file": "gin-blossoms-1992.mp4",
+      "bytes": 1308354,
+      "sha256": "23b8e374bd378eea62c7bbfb7306542ddcbbcd0c1f3e5d45299ff7dd03d907b1"
+    },
+    {
+      "id": "pavement-1992",
+      "title": "Pavement 1992",
+      "era": "90s",
+      "year": 1992,
+      "file": "pavement-1992.mp4",
+      "bytes": 1143418,
+      "sha256": "d7afaf4ae71cfd5615683f06167970d250dd421ae91c8f8494eabe31447c1ca2"
+    },
+    {
+      "id": "rap-1993",
+      "title": "Rap 1993",
+      "era": "90s",
+      "year": 1993,
+      "file": "rap-1993.mp4",
+      "bytes": 1576117,
+      "sha256": "007b6a672207ccb4a32a0b56b87ba34e03179af1b90a8db2f853c57c173e9cd8"
+    },
+    {
+      "id": "the-smashing-pumpkins-1993",
+      "title": "The Smashing Pumpkins 1993",
+      "era": "90s",
+      "year": 1993,
+      "file": "the-smashing-pumpkins-1993.mp4",
+      "bytes": 1425345,
+      "sha256": "427c55dada3b648fe3b7f82aed2a985a4c211a0cd5a42547d8fcb551dac4cc48"
+    },
+    {
+      "id": "sunny-day-real-estate-1994",
+      "title": "Sunny Day Real Estate 1994",
+      "era": "90s",
+      "year": 1994,
+      "file": "sunny-day-real-estate-1994.mp4",
+      "bytes": 1420538,
+      "sha256": "8110ca2a2993bdab5d1c42f22df4b300b8f91563d180f3c189babefe0e917c0d"
+    },
+    {
+      "id": "portishead-1994",
+      "title": "Portishead 1994",
+      "era": "90s",
+      "year": 1994,
+      "file": "portishead-1994.mp4",
+      "bytes": 1632399,
+      "sha256": "b99d7c9917a4bf410fb1597d5e92e608600e8a6b7adca7dc2246107123aeef61"
+    },
+    {
+      "id": "beastie-boys-1994",
+      "title": "Beastie Boys 1994",
+      "era": "90s",
+      "year": 1994,
+      "file": "beastie-boys-1994.mp4",
+      "bytes": 1605948,
+      "sha256": "044322f6e97072d98a2c1d66bdf5e89b04a7897f44171c5d33bcdd7e94dcbba8"
+    },
+    {
+      "id": "sublime-1996",
+      "title": "Sublime 1996",
+      "era": "90s",
+      "year": 1996,
+      "file": "sublime-1996.mp4",
+      "bytes": 1487745,
+      "sha256": "241742d59b8d53f3af6d5f9083d7eefa5a648b2122f37f7f9b9e54d5c6268a5a"
+    },
+    {
+      "id": "belle-and-sebastian-1996",
+      "title": "Belle and Sebastian 1996",
+      "era": "90s",
+      "year": 1996,
+      "file": "belle-and-sebastian-1996.mp4",
+      "bytes": 1420516,
+      "sha256": "44720164baf24318a99d2b90e2f6b69ed797c87adba8493f6e6626cb92e8e1f6"
+    },
+    {
+      "id": "built-to-spill-1997",
+      "title": "Built to Spill 1997",
+      "era": "90s",
+      "year": 1997,
+      "file": "built-to-spill-1997.mp4",
+      "bytes": 1428318,
+      "sha256": "c042475c51b8ea2bbd33bf4599fb7117821afeb9d4a8597427db18b69d411efe"
+    },
+    {
+      "id": "rap-1998",
+      "title": "Rap 1998",
+      "era": "90s",
+      "year": 1998,
+      "file": "rap-1998.mp4",
+      "bytes": 729199,
+      "sha256": "127afdab92fa5180f4f74d08954b3df9a0c1c153a2dd79d9283cede47d2e0db2"
+    },
+    {
+      "id": "moby-1999",
+      "title": "Moby 1999",
+      "era": "90s",
+      "year": 1999,
+      "file": "moby-1999.mp4",
+      "bytes": 1622614,
+      "sha256": "7e8bc4d01e1b275ee4407e27d2e12d4214408ae764292c7ab16986f1b7da18a5"
+    },
+    {
+      "id": "the-shins-2001",
+      "title": "The Shins 2001",
       "era": "modern",
-      "file": "slab-and-chill.mp4",
-      "bytes": 1581348,
-      "sha256": "8b014dc16a9005220c0b2432b3615415e1f0ecdc729d5df8d6a04c5de2529c4a"
+      "year": 2001,
+      "file": "the-shins-2001.mp4",
+      "bytes": 1493251,
+      "sha256": "41032511b5f8ed4076a59638de846c60c6237c6aad33c1dd9969e87abbb875fb"
+    },
+    {
+      "id": "the-strokes-2001",
+      "title": "The Strokes 2001",
+      "era": "modern",
+      "year": 2001,
+      "file": "the-strokes-2001.mp4",
+      "bytes": 996229,
+      "sha256": "4be2fad2852258da1c1fe0e72c0ca4b35541035fb44a7b39924ded7fcdd012be"
+    },
+    {
+      "id": "snail-mail-2003",
+      "title": "Snail Mail 2003",
+      "era": "modern",
+      "year": 2003,
+      "file": "snail-mail-2003.mp4",
+      "bytes": 1203080,
+      "sha256": "bd347f379d39aab7910a0b26785c190d8ec48395cc3827361dc29a9a1bd987f5"
+    },
+    {
+      "id": "diiv-2004",
+      "title": "DIIV 2004",
+      "era": "modern",
+      "year": 2004,
+      "file": "diiv-2004.mp4",
+      "bytes": 1457166,
+      "sha256": "7775dc56129a5e13a8c0041bc4fc1dd174f53ce621fb00811ee2efc4c84a7ec8"
+    },
+    {
+      "id": "beach-house-2005",
+      "title": "Beach House 2005",
+      "era": "modern",
+      "year": 2005,
+      "file": "beach-house-2005.mp4",
+      "bytes": 1544347,
+      "sha256": "565aaadc9aa822f77481a6ff9cab81434bb95869a6970a57bf4b1dcd995dc8e5"
     }
   ]
 }
