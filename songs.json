@@ -29,6 +29,24 @@
       "sha256": "e698b71a2fc846b522f3df33399ebf3449250b264f53da73788f11d889e597e4"
     },
     {
+      "id": "carole-king-1971",
+      "title": "Carole King 1971",
+      "era": "70s",
+      "year": 1971,
+      "file": "carole-king-1971.mp4",
+      "bytes": 1460518,
+      "sha256": "6647d8d0bc1529699e01a9608a8f059841ec1fe15307782e738a60cb38c83fa9"
+    },
+    {
+      "id": "the-doors-1971",
+      "title": "The Doors 1971",
+      "era": "70s",
+      "year": 1971,
+      "file": "the-doors-1971.mp4",
+      "bytes": 1148975,
+      "sha256": "fbd85d1d3fb4e41afc7f0722f53ebfb96c8a56bf43f659995f2b4b6ca7fb81ae"
+    },
+    {
       "id": "al-green-1972",
       "title": "Al Green 1972",
       "era": "70s",
@@ -45,6 +63,24 @@
       "file": "al-green-1972-2.mp4",
       "bytes": 1582611,
       "sha256": "0be30f5f4f2fe59ab3d877cd872792bc30d3080f7509921f08dca009002728bf"
+    },
+    {
+      "id": "stevie-wonder-1972",
+      "title": "Stevie Wonder 1972",
+      "era": "70s",
+      "year": 1972,
+      "file": "stevie-wonder-1972.mp4",
+      "bytes": 1529488,
+      "sha256": "9385b5afaba17a531741ca47cf1fa737fdf73e8c5b50bc38b47c7061883493aa"
+    },
+    {
+      "id": "pink-floyd-1973",
+      "title": "Pink Floyd 1973",
+      "era": "70s",
+      "year": 1973,
+      "file": "pink-floyd-1973.mp4",
+      "bytes": 1740562,
+      "sha256": "c014009cd2723feb761761eb9a4bf39511543ecd613c80ddacc0003e72b7580b"
     },
     {
       "id": "kool-the-gang-1974",
@@ -135,6 +171,24 @@
       "file": "kansas-1977.mp4",
       "bytes": 1711494,
       "sha256": "e954f55fa9efcce79700ac21a677570ed44c0c5a6799e2f84f7d592033139d55"
+    },
+    {
+      "id": "bob-marley-1977",
+      "title": "Bob Marley 1977",
+      "era": "70s",
+      "year": 1977,
+      "file": "bob-marley-1977.mp4",
+      "bytes": 1633686,
+      "sha256": "624b69c13f696db3643668bb5c7ea3e518fb592abef81ebfab0a3bd193b83801"
+    },
+    {
+      "id": "fleetwood-mac-1977",
+      "title": "Fleetwood Mac 1977",
+      "era": "70s",
+      "year": 1977,
+      "file": "fleetwood-mac-1977.mp4",
+      "bytes": 1496481,
+      "sha256": "37f25902ad99a610d901d56761dc1c09c0d4b776c888a2837f6bb46bfbea83fe"
     },
     {
       "id": "the-cars-1978",
@@ -308,6 +362,24 @@
       "sha256": "aea98f914a299088cd53667ec61691ad76c51acee0ff3e22a9e05fd944cd254d"
     },
     {
+      "id": "depeche-mode-1986",
+      "title": "Depeche Mode 1986",
+      "era": "80s",
+      "year": 1986,
+      "file": "depeche-mode-1986.mp4",
+      "bytes": 1294026,
+      "sha256": "33fd409bd89d6f60bd2229e1831b427d83cc749a905feb8662e30e86bb276751"
+    },
+    {
+      "id": "paul-simon-1986",
+      "title": "Paul Simon 1986",
+      "era": "80s",
+      "year": 1986,
+      "file": "paul-simon-1986.mp4",
+      "bytes": 1911871,
+      "sha256": "b0da71f3a67fa7a6ed640ae0b4be000d5b6c2ed7486e79acbc7765fadc6e2da9"
+    },
+    {
       "id": "the-cure-1987",
       "title": "The Cure 1987",
       "era": "80s",
@@ -360,6 +432,15 @@
       "file": "ride-1990.mp4",
       "bytes": 1750565,
       "sha256": "59b15193713dbafffd72f84eaa9b2c83b378f25db63a02a68774edec1207ebdf"
+    },
+    {
+      "id": "bell-biv-devoe-1990",
+      "title": "Bell Biv DeVoe 1990",
+      "era": "90s",
+      "year": 1990,
+      "file": "bell-biv-devoe-1990.mp4",
+      "bytes": 1679242,
+      "sha256": "14d8194b57a6485cccaccf3f6c0bff7eaca058a61955e63d1748123b8511a985"
     },
     {
       "id": "massive-attack-1991",
@@ -488,6 +569,15 @@
       "sha256": "c042475c51b8ea2bbd33bf4599fb7117821afeb9d4a8597427db18b69d411efe"
     },
     {
+      "id": "third-eye-blind-1997",
+      "title": "Third Eye Blind 1997",
+      "era": "90s",
+      "year": 1997,
+      "file": "third-eye-blind-1997.mp4",
+      "bytes": 623510,
+      "sha256": "e6567cd979f3dda64dce9939f8ff0ad9250293af621454992dbff9f0eb5d5e62"
+    },
+    {
       "id": "rap-1998",
       "title": "Rap 1998",
       "era": "90s",
@@ -522,6 +612,15 @@
       "file": "the-strokes-2001.mp4",
       "bytes": 996229,
       "sha256": "4be2fad2852258da1c1fe0e72c0ca4b35541035fb44a7b39924ded7fcdd012be"
+    },
+    {
+      "id": "interpol-2002",
+      "title": "Interpol 2002",
+      "era": "modern",
+      "year": 2002,
+      "file": "interpol-2002.mp4",
+      "bytes": 1204603,
+      "sha256": "b51bff7b0a687eceb72cf1463d357f76856e25ac9e2d0287035f120e5a61dea3"
     },
     {
       "id": "snail-mail-2003",
