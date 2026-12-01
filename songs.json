@@ -74,6 +74,15 @@
       "sha256": "c014009cd2723feb761761eb9a4bf39511543ecd613c80ddacc0003e72b7580b"
     },
     {
+      "id": "yes-1973",
+      "title": "Yes 1973",
+      "era": "70s",
+      "year": 1973,
+      "file": "yes-1973.mp4",
+      "bytes": 1389490,
+      "sha256": "6ad8811c3e05cbc4990effc0ceeb0a97d8c0ee91ab8d43e33f8eddc2e246878f"
+    },
+    {
       "id": "kool-the-gang-1974",
       "title": "Kool & the Gang 1974",
       "era": "70s",
@@ -182,6 +191,15 @@
       "sha256": "37f25902ad99a610d901d56761dc1c09c0d4b776c888a2837f6bb46bfbea83fe"
     },
     {
+      "id": "foreigner-1977",
+      "title": "Foreigner 1977",
+      "era": "70s",
+      "year": 1977,
+      "file": "foreigner-1977.mp4",
+      "bytes": 1576637,
+      "sha256": "e0aa00664d51110cf80bc77d69b5a7c51940b633e5b4cf9a22501217cc63cbd9"
+    },
+    {
       "id": "the-cars-1978",
       "title": "The Cars 1978",
       "era": "70s",
@@ -245,6 +263,15 @@
       "sha256": "40777c147c4f301e8d97364a4d6e9d877a4cfe1e5ac3f1bc39bf5f1fa6b353c0"
     },
     {
+      "id": "the-cure-1980",
+      "title": "The Cure 1980",
+      "era": "80s",
+      "year": 1980,
+      "file": "the-cure-1980.mp4",
+      "bytes": 1456457,
+      "sha256": "a6b962ce71cb9a9a86b8a81182323bcf1b864b1afd13d4cf989fc7745d7739d9"
+    },
+    {
       "id": "van-halen-1981",
       "title": "Van Halen 1981",
       "era": "80s",
@@ -272,6 +299,15 @@
       "sha256": "f6fe8195afe9744ce18a3013e74bc66550ac7411f097daed082f651908ea39c0"
     },
     {
+      "id": "phil-collins-1981",
+      "title": "Phil Collins 1981",
+      "era": "80s",
+      "year": 1981,
+      "file": "phil-collins-1981.mp4",
+      "bytes": 1477708,
+      "sha256": "ed6459108e4feea81a2bd9ea2f5537a96cf178bfe0a739acb1647db206536eb6"
+    },
+    {
       "id": "michael-jackson-1982",
       "title": "Michael Jackson 1982",
       "era": "80s",
@@ -288,6 +324,15 @@
       "file": "the-english-beat-1982.mp4",
       "bytes": 1328426,
       "sha256": "5d725b1b19f30d5bb7ec284b786a857a9468137dc6c1e9ca33f50ab8563e4a88"
+    },
+    {
+      "id": "roxy-music-1982",
+      "title": "Roxy Music 1982",
+      "era": "80s",
+      "year": 1982,
+      "file": "roxy-music-1982.mp4",
+      "bytes": 1544257,
+      "sha256": "36821dd96eacc6aaa0fd293a644c00b8644d4bb237826d2b9ed1792eea435c55"
     },
     {
       "id": "madonna-1983",
@@ -308,6 +353,15 @@
       "sha256": "f16ad158a212d66b8b6031dabdbb2a79cc95e13225722b63cde3fc63f5fd6bd7"
     },
     {
+      "id": "the-smiths-1983",
+      "title": "The Smiths 1983",
+      "era": "80s",
+      "year": 1983,
+      "file": "the-smiths-1983.mp4",
+      "bytes": 1062278,
+      "sha256": "de5320b884060fcb0688cf1f07227402469ec64b9ddfcdc39655336d043039d4"
+    },
+    {
       "id": "prince-1984",
       "title": "Prince 1984",
       "era": "80s",
@@ -324,6 +378,15 @@
       "file": "van-halen-1984.mp4",
       "bytes": 1685094,
       "sha256": "09f9f5478e567fa2868b79e173562abd67b924e6f708840f478aff2d7886a446"
+    },
+    {
+      "id": "don-henley-1984",
+      "title": "Don Henley 1984",
+      "era": "80s",
+      "year": 1984,
+      "file": "don-henley-1984.mp4",
+      "bytes": 1390739,
+      "sha256": "6c3d9231fde75ecdf9c4d6cc7df2c337562aa59d6122199e552b8e28cb5d5d67"
     },
     {
       "id": "rap-1985",
@@ -351,6 +414,15 @@
       "file": "r-e-m-1985.mp4",
       "bytes": 1024247,
       "sha256": "aea98f914a299088cd53667ec61691ad76c51acee0ff3e22a9e05fd944cd254d"
+    },
+    {
+      "id": "a-ha-1985",
+      "title": "a-ha 1985",
+      "era": "80s",
+      "year": 1985,
+      "file": "a-ha-1985.mp4",
+      "bytes": 1313919,
+      "sha256": "b7b6a7c49c708018a6a722eb98d967ca04b612d4e80e06efa3763b6892b25a7e"
     },
     {
       "id": "depeche-mode-1986",
@@ -425,6 +497,15 @@
       "sha256": "14d8194b57a6485cccaccf3f6c0bff7eaca058a61955e63d1748123b8511a985"
     },
     {
+      "id": "lush-1990",
+      "title": "Lush 1990",
+      "era": "90s",
+      "year": 1990,
+      "file": "lush-1990.mp4",
+      "bytes": 1507471,
+      "sha256": "208eb5c1903c12a0ad635ae614d8e7f1adf249673ee854fdf74629931a357a6b"
+    },
+    {
       "id": "massive-attack-1991",
       "title": "Massive Attack 1991",
       "era": "90s",
@@ -450,6 +531,15 @@
       "file": "nirvana-1991.mp4",
       "bytes": 1331167,
       "sha256": "e98a45d80cab116417fb2481f95f93cf6a16e09b0611494e8ef6dc409be61099"
+    },
+    {
+      "id": "catherine-wheel-1991",
+      "title": "Catherine Wheel 1991",
+      "era": "90s",
+      "year": 1991,
+      "file": "catherine-wheel-1991.mp4",
+      "bytes": 1674741,
+      "sha256": "1615f319c2597d896301a767cfee81bf30672300ecfb6ca43d201365ed862a86"
     },
     {
       "id": "rap-1992",
@@ -497,6 +587,24 @@
       "sha256": "427c55dada3b648fe3b7f82aed2a985a4c211a0cd5a42547d8fcb551dac4cc48"
     },
     {
+      "id": "frente-1993",
+      "title": "Frente 1993",
+      "era": "90s",
+      "year": 1993,
+      "file": "frente-1993.mp4",
+      "bytes": 1213297,
+      "sha256": "613860ed24fbe0ef3d578e6042f9c4cfd7a5292aefb8af70c3e4f42102fba496"
+    },
+    {
+      "id": "naughty-by-nature-1993",
+      "title": "Naughty by Nature 1993",
+      "era": "90s",
+      "year": 1993,
+      "file": "naughty-by-nature-1993.mp4",
+      "bytes": 1339389,
+      "sha256": "9e1ce7ab601ce366f9b3776c859a118fe94917fbc9991a3a3de6089fc902989b"
+    },
+    {
       "id": "sunny-day-real-estate-1994",
       "title": "Sunny Day Real Estate 1994",
       "era": "90s",
@@ -522,6 +630,24 @@
       "file": "beastie-boys-1994.mp4",
       "bytes": 1605948,
       "sha256": "044322f6e97072d98a2c1d66bdf5e89b04a7897f44171c5d33bcdd7e94dcbba8"
+    },
+    {
+      "id": "warren-g-1994",
+      "title": "Warren G 1994",
+      "era": "90s",
+      "year": 1994,
+      "file": "warren-g-1994.mp4",
+      "bytes": 1582298,
+      "sha256": "784162003ec70d2fc3ed50067bda725fd802bc19a57a6d7c324e6e8d1e0266ac"
+    },
+    {
+      "id": "oasis-1995",
+      "title": "Oasis 1995",
+      "era": "90s",
+      "year": 1995,
+      "file": "oasis-1995.mp4",
+      "bytes": 1372186,
+      "sha256": "f7b3cb3d1bfdce212d58b44397708826bc35a8cab03a0b483a0e95a49edf4a17"
     },
     {
       "id": "sublime-1996",
@@ -569,6 +695,15 @@
       "sha256": "127afdab92fa5180f4f74d08954b3df9a0c1c153a2dd79d9283cede47d2e0db2"
     },
     {
+      "id": "air-1998",
+      "title": "Air 1998",
+      "era": "90s",
+      "year": 1998,
+      "file": "air-1998.mp4",
+      "bytes": 1836085,
+      "sha256": "e2434ca275247513e87f28b5c8d3789f3951455fc57d9e7fff6dad37608642de"
+    },
+    {
       "id": "moby-1999",
       "title": "Moby 1999",
       "era": "90s",
@@ -576,6 +711,15 @@
       "file": "moby-1999.mp4",
       "bytes": 1622614,
       "sha256": "7e8bc4d01e1b275ee4407e27d2e12d4214408ae764292c7ab16986f1b7da18a5"
+    },
+    {
+      "id": "coldplay-2000",
+      "title": "Coldplay 2000",
+      "era": "modern",
+      "year": 2000,
+      "file": "coldplay-2000.mp4",
+      "bytes": 1349457,
+      "sha256": "4c264b10bfa6cea1c502ff3bc2ebed9bab8c24930f7754a66c2037156f8857ef"
     },
     {
       "id": "the-shins-2001",
@@ -605,6 +749,15 @@
       "sha256": "b51bff7b0a687eceb72cf1463d357f76856e25ac9e2d0287035f120e5a61dea3"
     },
     {
+      "id": "jack-johnson-2002",
+      "title": "Jack Johnson 2002",
+      "era": "modern",
+      "year": 2002,
+      "file": "jack-johnson-2002.mp4",
+      "bytes": 1474387,
+      "sha256": "bb97768d426f62a2d18ad36d4bbf16f5261899dc63d79bc1653f6ec873477d9f"
+    },
+    {
       "id": "snail-mail-2003",
       "title": "Snail Mail 2003",
       "era": "modern",
@@ -612,6 +765,15 @@
       "file": "snail-mail-2003.mp4",
       "bytes": 1203080,
       "sha256": "bd347f379d39aab7910a0b26785c190d8ec48395cc3827361dc29a9a1bd987f5"
+    },
+    {
+      "id": "the-postal-service-2003",
+      "title": "The Postal Service 2003",
+      "era": "modern",
+      "year": 2003,
+      "file": "the-postal-service-2003.mp4",
+      "bytes": 1022320,
+      "sha256": "683be13a53ed4650125c9f12741a54d859f1b14284bda42e813df7d0bc813e65"
     },
     {
       "id": "diiv-2004",
