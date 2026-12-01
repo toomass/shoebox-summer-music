@@ -38,15 +38,6 @@
       "sha256": "6647d8d0bc1529699e01a9608a8f059841ec1fe15307782e738a60cb38c83fa9"
     },
     {
-      "id": "the-doors-1971",
-      "title": "The Doors 1971",
-      "era": "70s",
-      "year": 1971,
-      "file": "the-doors-1971.mp4",
-      "bytes": 1148975,
-      "sha256": "fbd85d1d3fb4e41afc7f0722f53ebfb96c8a56bf43f659995f2b4b6ca7fb81ae"
-    },
-    {
       "id": "al-green-1972",
       "title": "Al Green 1972",
       "era": "70s",
@@ -369,15 +360,6 @@
       "file": "depeche-mode-1986.mp4",
       "bytes": 1294026,
       "sha256": "33fd409bd89d6f60bd2229e1831b427d83cc749a905feb8662e30e86bb276751"
-    },
-    {
-      "id": "paul-simon-1986",
-      "title": "Paul Simon 1986",
-      "era": "80s",
-      "year": 1986,
-      "file": "paul-simon-1986.mp4",
-      "bytes": 1911871,
-      "sha256": "b0da71f3a67fa7a6ed640ae0b4be000d5b6c2ed7486e79acbc7765fadc6e2da9"
     },
     {
       "id": "the-cure-1987",
